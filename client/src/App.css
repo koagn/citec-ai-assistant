@@ -242,6 +242,15 @@
   color: var(--heading);
 }
 
+.topbar-greeting {
+  padding-left: 13px;
+  border-left: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
 .topbar-right {
   margin-left: auto;
   display: flex;
@@ -615,6 +624,29 @@
     padding: 0 15px;
   }
 
+  .menu-button {
+    margin-right: 7px;
+  }
+
+  .topbar-title {
+    flex: 1;
+    min-width: 0;
+    gap: 7px;
+  }
+
+  .topbar-title-label {
+    display: none;
+  }
+
+  .topbar-greeting {
+    min-width: 0;
+    max-width: 150px;
+    padding-left: 0;
+    overflow: hidden;
+    border-left: 0;
+    text-overflow: ellipsis;
+  }
+
   .topbar-right {
     gap: 5px;
   }
@@ -629,6 +661,12 @@
 
   .chat-area {
     padding: 25px 15px;
+  }
+
+  @media (max-width: 420px) {
+    .topbar-greeting {
+      max-width: 105px;
+    }
   }
 
   .suggestion-grid {

@@ -33,7 +33,7 @@ const suggestions = [
 ];
 
 function ChatApp() {
-  const { logout } = useAuth();
+  const { logout, user } = useAuth();
   const { theme, toggleTheme } = useTheme();
   const navigate = useNavigate();
   const [messages, setMessages] = useState([]);
@@ -268,7 +268,10 @@ function ChatApp() {
           </button>
           <div className="topbar-title">
             <span className="status-dot" />
-            CITEC AI Assistant
+            <span className="topbar-title-label">CITEC AI Assistant</span>
+            <span className="topbar-greeting">
+              Hello, {user?.name?.trim() || "there"}!
+            </span>
           </div>
           <div className="topbar-right">
             <span className="beta-label">BETA</span>
